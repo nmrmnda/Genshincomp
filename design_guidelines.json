@@ -1,0 +1,88 @@
+{
+  "theme": "dark",
+  "archetype": "5 (Luxury)",
+  "rationale": "Genshin Impact features a magical, premium dark fantasy aesthetic. Deep navy combined with gold accents fits the 'Luxury/Premium' archetype perfectly, giving the companion app an immersive, elegant, and strategic feel.",
+  "typography": {
+    "heading_font": "Playfair Display",
+    "body_font": "Outfit",
+    "hierarchy": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl tracking-tight font-black",
+      "h2": "text-2xl sm:text-3xl lg:text-4xl tracking-tight font-light",
+      "h3": "text-xl sm:text-2xl font-medium",
+      "body": "text-base leading-relaxed text-slate-300",
+      "overline": "text-xs uppercase tracking-[0.2em] font-semibold text-yellow-500/80"
+    }
+  },
+  "colors": {
+    "background": {
+      "base": "#0A0F1D",
+      "surface": "#121A2F",
+      "surface_glass": "rgba(18, 26, 47, 0.6)"
+    },
+    "text": {
+      "primary": "#FFFFFF",
+      "secondary": "#94A3B8",
+      "accent": "#D4AF37"
+    },
+    "accents": {
+      "gold": "#D4AF37",
+      "gold_glow": "rgba(212, 175, 55, 0.4)",
+      "pyro": "#FF5D5D",
+      "hydro": "#33CCFF",
+      "electro": "#C67DFF",
+      "geo": "#FBBF24"
+    }
+  },
+  "components": {
+    "cards": {
+      "style": "glassmorphism",
+      "background": "bg-[#121A2F]/60 backdrop-blur-xl",
+      "border": "border border-white/10 hover:border-[#D4AF37]/50",
+      "shadow": "shadow-[0_8px_32px_rgba(0,0,0,0.5)]",
+      "hover": "transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_8px_32px_rgba(212,175,55,0.15)]"
+    },
+    "badges": {
+      "premium": "bg-gradient-to-r from-yellow-600/20 to-yellow-900/20 border border-yellow-500/30 text-yellow-400 text-xs px-3 py-1 rounded-full backdrop-blur-md",
+      "budget": "bg-gradient-to-r from-blue-600/20 to-blue-900/20 border border-blue-500/30 text-blue-400 text-xs px-3 py-1 rounded-full backdrop-blur-md",
+      "f2p": "bg-gradient-to-r from-emerald-600/20 to-emerald-900/20 border border-emerald-500/30 text-emerald-400 text-xs px-3 py-1 rounded-full backdrop-blur-md",
+      "reaction": "bg-slate-900/80 border border-white/5 text-slate-200 text-xs px-3 py-1 rounded-full flex items-center gap-2"
+    },
+    "buttons": {
+      "primary": "bg-gradient-to-r from-[#D4AF37] to-[#B38F24] text-black font-semibold rounded-lg px-6 py-3 hover:opacity-90 transition-opacity shadow-[0_0_15px_rgba(212,175,55,0.3)]",
+      "secondary": "bg-transparent border border-[#D4AF37]/30 text-[#D4AF37] hover:bg-[#D4AF37]/10 rounded-lg px-6 py-3 transition-colors"
+    }
+  },
+  "layout": {
+    "spacing_system": "Use generous spacing (p-6, p-8, p-12) to give the UI a premium feel. Avoid cramped elements.",
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "grid": "Bento Grid protocol for character dashboard. Use strict hierarchy. Mobile-first grid-cols-1, scaling to grid-cols-12 on desktop."
+  },
+  "motion": {
+    "hover": "Subtle translate-y-1 and glow increase on interactive elements.",
+    "entrance": "Staggered fade-up for grid items and character cards using framer-motion."
+  },
+  "media": {
+    "image_urls": [
+      {
+        "url": "https://images.unsplash.com/photo-1483401757487-2ced3fa77952?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODB8MHwxfHNlYXJjaHw0fHxkYXJrJTIwZmFudGFzeSUyMHN0YXJyeSUyMG5pZ2h0JTIwc2t5JTIwZ2FsYXh5JTIwYmFja2dyb3VuZHxlbnwwfHx8fDE3ODMxNDE2NTZ8MA&ixlib=rb-4.1.0&q=85",
+        "category": "background",
+        "description": "Starry night sky, use as global app background overlay with very low opacity (10-20%) and mix-blend-overlay or multiply."
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1513628253939-010e64ac66cd?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODB8MHwxfHNlYXJjaHwzfHxkYXJrJTIwZmFudGFzeSUyMHN0YXJyeSUyMG5pZ2h0JTIwc2t5JTIwZ2FsYXh5JTIwYmFja2dyb3VuZHxlbnwwfHx8fDE3ODMxNDE2NTZ8MA&ixlib=rb-4.1.0&q=85",
+        "category": "card_texture",
+        "description": "Low angle starry night, use inside premium cards or hero section with heavy mask-image or gradient blending."
+      }
+    ]
+  },
+  "instructions_to_main_agent": [
+    "Strictly follow the Dark Fantasy / Luxury archetype. Use deep navy (#0A0F1D) and gold accents (#D4AF37). Do NOT use generic purple/teal SaaS colors.",
+    "For the 5 Genshin characters (Mavuika, Arlecchino, Navia, Clorinde, Neuvillette) and teammates, use valid publicly available Genshin Impact Wiki images (e.g. static.wikia.nocookie.net). If direct URL finding is hard via code, use the provided starry background image masked into a circle/portrait with the character's name overlaid gracefully in Playfair Display as a fallback.",
+    "Apply 'data-testid' to all buttons, cards, and interactive elements using kebab-case role-based naming (e.g., 'data-testid=\"character-select-mavuika\"', 'data-testid=\"party-card-premium\"').",
+    "Implement the 'Bento Grid' for the Character Detail Page: The Main Character Build is the dominant visual (Hero Card), and the 3 Party Recommendations (Premium, Budget, F2P) are arranged below it.",
+    "Install and use 'lucide-react' for elemental icons and UI icons. Mimic Genshin element icons using standard icons (e.g., Flame for Pyro, Droplets for Hydro, Zap for Electro).",
+    "Use Framer Motion for staggered list entrance animations when the user selects a character.",
+    "Ensure 'localStorage' is used for saving the user's favorite characters/teams. Add a 'data-testid=\"favorite-toggle\"' to the button.",
+    "For Typography, import 'Playfair Display' and 'Outfit'. NEVER use 'Inter' for headings."
+  ]
+}
